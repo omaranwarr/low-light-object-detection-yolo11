@@ -1,0 +1,13 @@
+{
+    "condition": "gamma",
+    "precision": 0.6720598645640113,
+    "recall": 0.530192391085936,
+    "f1": 0.5927558461571834,
+    "mAP50": 0.5867974888016996,
+    "mAP50-95": 0.3089871456427307,
+    "enhancement_ms_per_image": 0.3024,
+    "yolo_preprocess_ms_per_image": 0.2830094005103027,
+    "inference_ms_per_image": 23.937695539534563,
+    "postprocess_ms_per_image": 0.9162616013833484,
+    "total_compute_ms_per_image": 25.439366541428214
+}

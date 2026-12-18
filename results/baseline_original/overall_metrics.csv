@@ -1,0 +1,2 @@
+condition,model,device,imgsz,precision,recall,f1,mAP50,mAP50-95,preprocess_ms_per_image,inference_ms_per_image,postprocess_ms_per_image,enhancement_ms_per_image
+Original,YOLO11n,CPU,640,0.6760436364204384,0.5298353729924039,0.5940759055692862,0.5872698331359455,0.3084929532422221,0.2691919978178808,23.462254429759962,0.8642022407450652,0.0

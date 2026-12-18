@@ -1,0 +1,13 @@
+{
+    "condition": "histogram",
+    "precision": 0.6428344583843132,
+    "recall": 0.46159153396827074,
+    "f1": 0.5373414711133467,
+    "mAP50": 0.5095243045284085,
+    "mAP50-95": 0.2671019115376965,
+    "enhancement_ms_per_image": 2.2697,
+    "yolo_preprocess_ms_per_image": 0.28208159341594613,
+    "inference_ms_per_image": 23.152132029338414,
+    "postprocess_ms_per_image": 0.855186032873792,
+    "total_compute_ms_per_image": 26.559099655628152
+}

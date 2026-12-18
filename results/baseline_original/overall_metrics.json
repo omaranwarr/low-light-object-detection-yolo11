@@ -1,0 +1,15 @@
+{
+    "condition": "Original",
+    "model": "YOLO11n",
+    "device": "CPU",
+    "imgsz": 640,
+    "precision": 0.6760436364204384,
+    "recall": 0.5298353729924039,
+    "f1": 0.5940759055692862,
+    "mAP50": 0.5872698331359455,
+    "mAP50-95": 0.3084929532422221,
+    "preprocess_ms_per_image": 0.2691919978178808,
+    "inference_ms_per_image": 23.462254429759962,
+    "postprocess_ms_per_image": 0.8642022407450652,
+    "enhancement_ms_per_image": 0.0
+}

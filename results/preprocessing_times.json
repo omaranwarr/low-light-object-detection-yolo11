@@ -1,0 +1,23 @@
+[
+    {
+        "method": "gamma",
+        "images": 7363,
+        "mean_ms_per_image": 0.3024434064491282,
+        "median_ms_per_image": 0.1920829527080059,
+        "std_ms": 0.36365680077556317
+    },
+    {
+        "method": "histogram",
+        "images": 7363,
+        "mean_ms_per_image": 2.269685693176517,
+        "median_ms_per_image": 1.3396251015365124,
+        "std_ms": 3.4702311837595428
+    },
+    {
+        "method": "clahe",
+        "images": 7363,
+        "mean_ms_per_image": 1.7544114824665757,
+        "median_ms_per_image": 0.9862920269370079,
+        "std_ms": 3.0837123395500137
+    }
+]

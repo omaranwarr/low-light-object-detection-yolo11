@@ -1,0 +1,2 @@
+condition,precision,recall,f1,mAP50,mAP50-95,enhancement_ms_per_image,yolo_preprocess_ms_per_image,inference_ms_per_image,postprocess_ms_per_image,total_compute_ms_per_image
+gamma,0.6720598645640113,0.530192391085936,0.5927558461571834,0.5867974888016996,0.3089871456427307,0.3024,0.2830094005103027,23.937695539534563,0.9162616013833484,25.439366541428214

@@ -1,0 +1,2 @@
+condition,precision,recall,f1,mAP50,mAP50-95,enhancement_ms_per_image,yolo_preprocess_ms_per_image,inference_ms_per_image,postprocess_ms_per_image,total_compute_ms_per_image
+histogram,0.6428344583843132,0.46159153396827074,0.5373414711133467,0.5095243045284085,0.2671019115376965,2.2697,0.28208159341594613,23.152132029338414,0.855186032873792,26.559099655628152

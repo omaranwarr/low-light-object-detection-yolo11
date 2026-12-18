@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Raw ExDark dataset
+data/raw/
+
+# Generated dataset copies
+data/yolo/
+
+# Ultralytics outputs
+runs/
+
+# Cache/temp files
+*.cache
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ExDark dataset archives
+ExDark.zip
+ExDark_Annno.zip
+
+
+*.save

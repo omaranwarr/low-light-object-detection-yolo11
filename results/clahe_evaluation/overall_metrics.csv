@@ -1,0 +1,2 @@
+condition,precision,recall,f1,mAP50,mAP50-95,enhancement_ms_per_image,yolo_preprocess_ms_per_image,inference_ms_per_image,postprocess_ms_per_image,total_compute_ms_per_image
+clahe,0.6741492924770774,0.535043352503224,0.5965949247739396,0.5929117974499981,0.3133869696705532,1.7544,0.2940328556219068,23.327866660643018,0.8748374366076618,26.25113695287259
